@@ -1,0 +1,11 @@
+{
+  "name": "andrew-portfolio-agents",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-05-01",
+  "vars": { "ALLOWED_ORIGIN": "https://andrew-f-lee.github.io" },
+  "observability": { "enabled": false },
+  "ratelimits": [
+    { "name": "VISITOR_LIMIT", "namespace_id": "1101", "simple": { "limit": 4, "period": 60 } },
+    { "name": "MODEL_LIMIT", "namespace_id": "1102", "simple": { "limit": 8, "period": 60 } }
+  ]
+}

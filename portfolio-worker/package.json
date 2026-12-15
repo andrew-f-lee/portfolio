@@ -1,0 +1,24 @@
+{
+  "name": "andrew-portfolio-agents",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "integrate": "node scripts/integrate.mjs",
+    "dev": "wrangler dev --ip 127.0.0.1 --port 8787",
+    "deploy": "wrangler deploy"
+  },
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "wrangler": "^4.173.1"
+  },
+  "dependencies": {
+    "papaparse": "^5.7.2",
+    "pdfjs-dist": "^6.5.438",
+    "read-excel-file": "^9.3.28"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "private": true
+}
