@@ -56,7 +56,11 @@ export function makeModel(env, http) {
       body = await response.json();
     } catch (error) {
       if (error instanceof ServiceError) throw error;
-      throw new ServiceError('Gemini did not respond in time or returned an invalid response.');
+      if (error?.name === 'TimeoutError' || error?.name === 'AbortError')
+        throw new ServiceError('Gemini timed out. Try a narrower question.');
+      if (error instanceof SyntaxError)
+        throw new ServiceError('Gemini returned an invalid response.');
+      throw new ServiceError('The Worker could not reach Gemini. Try again shortly.');
     }
     const candidate = body.candidates?.[0];
     const answer = candidate?.content?.parts?.filter(part => !part.thought)
@@ -89,7 +93,7 @@ export async function searchCrossref(query, http) {
   } catch { return { available: false, sources: [] }; }
 }
 
-export async function handle(request, env, http = fetch) {
+export async function handle(request, env, http = (url, options) => globalThis.fetch(url, options)) {
   const origin = request.headers.get('origin');
   const allowed = origin === env.ALLOWED_ORIGIN && Boolean(origin);
   const headers = {
