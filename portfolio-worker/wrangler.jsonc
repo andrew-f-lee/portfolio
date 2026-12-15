@@ -2,6 +2,7 @@
   "name": "andrew-portfolio-agents",
   "main": "src/worker.mjs",
   "compatibility_date": "2026-05-01",
+  "compatibility_flags": ["fetch_redirect_error"],
   "vars": { "ALLOWED_ORIGIN": "https://andrew-f-lee.github.io" },
   "observability": { "enabled": false },
   "ratelimits": [
