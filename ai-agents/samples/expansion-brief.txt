@@ -1,0 +1,6 @@
+Northstar Commerce | Fulfillment network decision brief | Synthetic case
+Decision: whether to pilot a second fulfillment hub in the Midwest this quarter.
+The current East hub processes 42,000 orders monthly. Midwest shipments account for 31% of orders and average 4.1 days to delivery, versus 2.6 days for East shipments.
+Management can fund up to $120,000 for a reversible 90-day pilot. A permanent lease requires a separate capital approval.
+The operations team can test a regional third-party logistics partner or add carrier capacity from the East hub. A permanent Midwest lease would require an estimated $650,000 in initial fit-out and setup.
+Leadership prioritizes on-time delivery and contribution per order. Service coverage for returns and peak weeks remains uncertain.

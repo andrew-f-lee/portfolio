@@ -1,0 +1,7 @@
+Northstar Commerce | Third-Party Security Standard | SEC-14 | Revision 5
+Effective February 1, 2026. Owner: Information Security.
+Vendors processing customer data require a current security questionnaire, a data inventory, and a designated incident contact.
+Security must review evidence of access controls, encryption, and incident notification commitments.
+Submit security review material at least 20 business days before the intended signature date.
+Security may approve, conditionally approve with documented mitigations, or reject. Unresolved high-severity findings block signature.
+Vendors must notify Northstar of suspected customer data exposure within 24 hours.

@@ -1,0 +1,8 @@
+Northstar Commerce | Vendor Management Policy | VM-07 | Revision 3
+Effective January 15, 2026. Owner: Procurement Operations.
+Scope: all agreements involving an external supplier, including renewals.
+The business owner must open a renewal ticket at least 45 calendar days before the contract expires.
+Procurement validates price, scope, and service-level commitments. Legal reviews changes to liability, termination, or data processing terms.
+If a vendor handles customer data, Procurement must obtain written Security approval before routing the renewal for signature.
+The CFO must approve annual commitments above $100,000. Procurement may approve commitments at or below that threshold after required reviews.
+Store signed approvals, the contract and its data processing addendum in the vendor register.

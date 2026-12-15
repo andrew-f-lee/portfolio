@@ -1,0 +1,38 @@
+.agent-form { display: grid; gap: .8rem; max-width: 48rem; }
+.agent-form label { display: grid; gap: .25rem; font-weight: 600; }
+.agent-form p { margin: 0; }
+.agent-form small { font-weight: 400; }
+.agent-form textarea, .agent-form select, .agent-form input {
+  width: 100%; padding: .5rem; font: inherit; color: var(--ink);
+  background: var(--paper); border: 1px solid var(--line); border-radius: .35rem;
+}
+.agent-form textarea { resize: vertical; }
+.agent-button {
+  font: inherit; cursor: pointer; justify-self: start; color: var(--ink);
+  background: var(--paper); border: 1px solid var(--accent); border-radius: .4rem; padding: .4rem .8rem;
+}
+.agent-button:disabled { cursor: wait; opacity: .7; }
+.agent-primary { background: var(--accent); color: var(--paper); }
+.agent-answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+.agent-sources summary { cursor: pointer; overflow-wrap: anywhere; }
+.agent-sources blockquote { margin: .4rem 0 .8rem; padding-left: .6rem; border-left: 2px solid var(--line); white-space: pre-wrap; overflow-wrap: anywhere; }
+.agent-output { max-width: 56rem; }
+.agent-output:empty { display: none; }
+.agent-chart { display: block; width: 100%; height: auto; }
+.agent-fab {
+  position: fixed; inset: auto max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) auto;
+  z-index: 20; box-shadow: 0 .25rem 1.4rem #0003;
+}
+.agent-dialog {
+  width: min(28rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem);
+  position: fixed; inset: auto .75rem .75rem auto; margin: 0;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: .6rem;
+}
+.agent-dialog::backdrop { background: #0003; }
+.agent-dialog h2 { margin: .1rem 0; }
+.agent-dialog [role="log"] { max-height: min(40dvh, 22rem); overflow: auto; }
+.agent-dialog [role="log"] p { margin: .5rem 0; }
+.agent-dialog button[value="close"] { float: right; }
+.agent-form :focus-visible, .agent-button:focus-visible, .agent-dialog a:focus-visible, .agent-output summary:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 2px;
+}
